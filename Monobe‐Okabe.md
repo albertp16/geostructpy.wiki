@@ -2,14 +2,14 @@
 
 ## **Geostructural Engineering Computations**
 
-### **1. Overview**
+**1. Overview**
 This wiki provides documentation for key functions within the `Geostruct` class in the `geostructpy` package. These functions are used to compute lateral earth pressures, seismic coefficients, and various pressure coefficients for geostructural engineering applications.
 
 ---
 
 ## **2. Function Documentation**
 
-### **2.1 `calculate_coefficients(PGA: float) -> Tuple[float, float]`**
+**2.1 `calculate_coefficients(PGA: float) -> Tuple[float, float]`**
 **Description:**  
 Computes the seismic coefficients for horizontal and vertical acceleration.
 
@@ -33,7 +33,7 @@ print(kh, kv)  # Output: (0.20, 0.0)
 
 ---
 
-### **2.2 `inclination_angle(kh: float, kv: float) -> float`**
+**2.2 `inclination_angle(kh: float, kv: float) -> float`**
 **Description:**  
 Calculates the inclination angle of horizontal acceleration.
 
@@ -57,7 +57,7 @@ print(theta)  # Output: 11.3099 (degrees)
 
 ---
 
-### **2.3 `calculate_ko() -> float`**
+**2.3 `calculate_ko() -> float`**
 **Description:**  
 Computes the coefficient of lateral earth pressure at rest (`Ko`).
 
@@ -77,7 +77,7 @@ print(ko)  # Output: 0.5 (for φ = 30°)
 
 ---
 
-### **2.4 `static_active_pressure_coefficient() -> float`**
+**2.4 `static_active_pressure_coefficient() -> float`**
 **Description:**  
 Computes the **static active earth pressure coefficient** (`Ka`).
 
@@ -92,7 +92,7 @@ print(ka)  # Output: 0.333 (approximate for given angles)
 
 ---
 
-### **2.5 `static_passive_pressure_coefficient() -> float`**
+**2.5 `static_passive_pressure_coefficient() -> float`**
 **Description:**  
 Computes the **static passive earth pressure coefficient** (`Kp`).
 
@@ -107,7 +107,7 @@ print(kp)  # Output: 3.0 (approximate for given angles)
 
 ---
 
-### **2.6 `static_active_seismic_pressure_coefficient(theta: float) -> float`**
+**2.6 `static_active_seismic_pressure_coefficient(theta: float) -> float`**
 **Description:**  
 Computes the **seismic active earth pressure coefficient** (`Kae`).
 
@@ -125,7 +125,7 @@ print(kae)  # Output: 0.45 (approximate)
 
 ---
 
-### **2.7 `calculate_deltaKa(kae: float, kv: float, ka: float) -> float`**
+**2.7 `calculate_deltaKa(kae: float, kv: float, ka: float) -> float`**
 **Description:**  
 Computes the change in active earth pressure coefficient due to seismic forces (`ΔKa`).
 
@@ -145,7 +145,7 @@ print(deltaKa)  # Output: 0.117
 
 ---
 
-### **2.8 `compute_lateral_earth_pressures(PGA: float) -> None`**
+**2.8 `compute_lateral_earth_pressures(PGA: float) -> None`**
 **Description:**  
 Computes and prints the **lateral earth pressures** for different conditions.
 
