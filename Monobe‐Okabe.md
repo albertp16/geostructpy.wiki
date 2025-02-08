@@ -1,4 +1,4 @@
-**1. Overview**
+## **1. Overview**
 This documentation provides an in-depth guide for the key functions within the Geostruct class of the geostructpy package. These functions are specifically aligned with the Mononobe-Okabe method to compute seismic lateral earth pressures, seismic coefficients, and pressure coefficients essential for geostructural engineering applications.
 
 ---
