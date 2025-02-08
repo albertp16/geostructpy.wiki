@@ -1,9 +1,5 @@
-# GeostructPy Wiki
-
-## **Geostructural Engineering Computations**
-
 **1. Overview**
-This wiki provides documentation for key functions within the `Geostruct` class in the `geostructpy` package. These functions are used to compute lateral earth pressures, seismic coefficients, and various pressure coefficients for geostructural engineering applications.
+This documentation provides an in-depth guide for the key functions within the Geostruct class of the geostructpy package. These functions are specifically aligned with the Mononobe-Okabe method to compute seismic lateral earth pressures, seismic coefficients, and pressure coefficients essential for geostructural engineering applications.
 
 ---
 
